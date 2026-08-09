@@ -33,11 +33,11 @@ jobs:
       - name: Check required contribution assets
         run: |
           test -f CONTRIBUTION_WORKFLOW.md
-          test -f contribution-flow.css
+          test -f styles/pages/contribution-flow.css
           test -f contribution-flow.js
           test -f data/contribution.json
           test -f scripts/validate-contribution-flow.mjs
           test -f tests/e2e/contribution-flow.spec.cjs
-          grep -q 'contribution-flow.css' index.html
+          grep -q 'styles/pages/contribution-flow.css' index.html
           grep -q 'contribution-flow.js' index.html
           grep -q '#/contribute' index.html

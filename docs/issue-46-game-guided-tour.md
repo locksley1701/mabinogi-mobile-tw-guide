@@ -3,7 +3,7 @@
 ## 架構
 
 - `game-guided-tour.js`：六個步驟設定、狀態控制、版本化儲存、安全回退、目標定位、route／resize／scroll 重定位及鍵盤守衛。
-- `game-guided-tour.css`：使用既有語意色與古金色 token 的聚光框、箭頭、羊皮紙提示卡與減少動態效果規則。
+- `styles/components/game-guided-tour.css`：使用既有語意色與古金色 token 的聚光框、箭頭、羊皮紙提示卡與減少動態效果規則。
 - `app.js`：保留既有 hash router，另外發布 `fanatio:route-rendered` 事件及 `FanatioNavigation.openDrawer()`，讓導覽不用複製路由或抽屜邏輯。
 
 導覽不是置中的強制 modal。提示卡會依目標四周可用空間定位；視覺遮罩和聚光標示目標，且目標本身仍可點擊。導覽以事件守衛限制無關背景點擊與焦點逃逸；由於 `inert` 無法排除其中一個子元素，導覽不會把整個 app shell 設為 inert。既有手機抽屜本身的 `inert` 與 `aria-hidden` 管理不變。
