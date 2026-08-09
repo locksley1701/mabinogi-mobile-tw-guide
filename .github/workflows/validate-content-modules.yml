@@ -33,12 +33,12 @@ jobs:
       - name: Check required module assets and routes
         run: |
           test -f CONTENT_MODULE_ARCHITECTURE.md
-          test -f content-modules.css
+          test -f styles/pages/content-modules.css
           test -f content-modules.js
           test -f data/content-modules.json
           test -f scripts/validate-content-modules.mjs
           test -f tests/e2e/content-modules.spec.cjs
-          grep -q 'content-modules.css' index.html
+          grep -q 'styles/pages/content-modules.css' index.html
           grep -q 'content-modules.js' index.html
           grep -q '#/equipment' index.html
           grep -q '#/maps' index.html

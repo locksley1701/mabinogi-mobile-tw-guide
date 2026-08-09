@@ -6,7 +6,7 @@ const dataPath = join(root, 'data', 'content-modules.json');
 const contractPath = join(root, 'CONTENT_MODULE_ARCHITECTURE.md');
 const indexPath = join(root, 'index.html');
 const scriptPath = join(root, 'content-modules.js');
-const stylePath = join(root, 'content-modules.css');
+const stylePath = join(root, 'styles/pages/content-modules.css');
 
 function fail(message) {
   throw new Error(`CONTENT_MODULE_VALIDATION_FAILED: ${message}`);
@@ -119,7 +119,7 @@ for (const [id, route] of Object.entries(expected)) {
 }
 
 for (const required of [
-  'content-modules.css',
+  'styles/pages/content-modules.css',
   'content-modules.js',
   'data-content-module-nav'
 ]) {

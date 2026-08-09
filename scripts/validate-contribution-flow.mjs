@@ -13,7 +13,7 @@ const fail = message => {
 
 const requiredFiles = [
   'CONTRIBUTION_WORKFLOW.md',
-  'contribution-flow.css',
+  'styles/pages/contribution-flow.css',
   'contribution-flow.js',
   'data/contribution.json',
   'scripts/validate-contribution-flow.mjs',
@@ -141,7 +141,7 @@ for (const [pattern, label] of forbiddenPatterns) {
 }
 
 const index = read('index.html');
-for (const token of ['contribution-flow.css', 'contribution-flow.js', '#/contribute']) {
+for (const token of ['styles/pages/contribution-flow.css', 'contribution-flow.js', '#/contribute']) {
   if (!index.includes(token)) fail(`index.html 缺少 ${token}`);
 }
 

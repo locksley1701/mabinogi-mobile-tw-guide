@@ -209,16 +209,16 @@ jobs:
         run: |
           test -f styles.css
           test -f cooking.css
-          test -f icon-pilot.css
+          test -f styles/components/icon-pilot.css
           test -f ui-enhancements.css
-          test -f search-enhancements.css
+          test -f styles/components/search-enhancements.css
           test -f final-polish.css
           test -f theme-system.css
           test -f soft-contrast.css
           test -f forest-palette.css
           test -f theme-integration.css
           test -f a11y.css
-          test -f game-guided-tour.css
+          test -f styles/components/game-guided-tour.css
           test -f reading-system.css
           test -f theme-boot.js
           test -f search-normalization.js
@@ -272,10 +272,10 @@ jobs:
           grep -q 'a11y-enhancements.js' index.html
           grep -q 'theme-system.css' index.html
           grep -q 'forest-palette.css' index.html
-          grep -q 'icon-pilot.css' index.html
+          grep -q 'styles/components/icon-pilot.css' index.html
           grep -q 'reading-system.css' index.html
           grep -q 'a11y.css' index.html
-          grep -q 'game-guided-tour.css' index.html
+          grep -q 'styles/components/game-guided-tour.css' index.html
           grep -q 'final-polish.js' index.html
           grep -q 'game-guided-tour.js' index.html
 
