@@ -58,7 +58,7 @@ html[data-theme="dark"] .status-badge.status-unknown {
   .topbar__title {
     min-width: 0;
     padding-left: 35px;
-    background: url("assets/emblem.svg") left center / 27px 27px no-repeat;
+    background: url("../../assets/emblem.svg") left center / 27px 27px no-repeat;
   }
   .topbar__title::before {
     content: "法那提歐的愛爾琳手札";
