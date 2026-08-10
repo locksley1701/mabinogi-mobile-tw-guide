@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 
 const requiredFiles = [
-  'reading-system.css',
+  'styles/utilities/reading-system.css',
   'reading-system.js',
   'theme-boot.js',
   'index.html'
@@ -14,7 +14,7 @@ for (const file of requiredFiles) {
 }
 
 if (!errors.length) {
-  const css = fs.readFileSync('reading-system.css', 'utf8');
+  const css = fs.readFileSync('styles/utilities/reading-system.css', 'utf8');
   const js = fs.readFileSync('reading-system.js', 'utf8');
   const boot = fs.readFileSync('theme-boot.js', 'utf8');
   const html = fs.readFileSync('index.html', 'utf8');
@@ -29,7 +29,7 @@ if (!errors.length) {
   if (!js.includes('fanatio-reading-size')) errors.push('JS 缺少閱讀尺寸儲存鍵');
   if (!boot.includes('fanatio-reading-size')) errors.push('前置啟動未讀取閱讀尺寸');
   if (!boot.includes('dataset.readingSize')) errors.push('前置啟動未設定 data-reading-size');
-  if (!html.includes('reading-system.css')) errors.push('index.html 未載入 reading-system.css');
+  if (!html.includes('styles/utilities/reading-system.css')) errors.push('index.html 未載入 styles/utilities/reading-system.css');
   if (!html.includes('reading-system.js')) errors.push('index.html 未載入 reading-system.js');
   if (!css.includes('--read-copy-size')) errors.push('CSS 缺少正文 token');
   if (!css.includes('--read-caption-size')) errors.push('CSS 缺少輔助文字 token');

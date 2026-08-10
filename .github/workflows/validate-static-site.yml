@@ -217,9 +217,9 @@ jobs:
           test -f soft-contrast.css
           test -f forest-palette.css
           test -f theme-integration.css
-          test -f a11y.css
+          test -f styles/utilities/a11y.css
           test -f styles/components/game-guided-tour.css
-          test -f reading-system.css
+          test -f styles/utilities/reading-system.css
           test -f theme-boot.js
           test -f search-normalization.js
           test -f search-enhancements.js
@@ -273,8 +273,8 @@ jobs:
           grep -q 'theme-system.css' index.html
           grep -q 'forest-palette.css' index.html
           grep -q 'styles/components/icon-pilot.css' index.html
-          grep -q 'reading-system.css' index.html
-          grep -q 'a11y.css' index.html
+          grep -q 'styles/utilities/reading-system.css' index.html
+          grep -q 'styles/utilities/a11y.css' index.html
           grep -q 'styles/components/game-guided-tour.css' index.html
           grep -q 'final-polish.js' index.html
           grep -q 'game-guided-tour.js' index.html
