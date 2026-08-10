@@ -210,7 +210,7 @@ jobs:
           test -f styles.css
           test -f cooking.css
           test -f styles/components/icon-pilot.css
-          test -f ui-enhancements.css
+          test -f styles/components/ui-enhancements.css
           test -f styles/components/search-enhancements.css
           test -f final-polish.css
           test -f theme-system.css
