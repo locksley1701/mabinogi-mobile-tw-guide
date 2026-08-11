@@ -171,7 +171,7 @@ jobs:
           done
           for palette in forest moonlight hearth amethyst contrast; do
             grep -q "id: '$palette'" theme-system.js
-            grep -q "data-palette=\"$palette\"" theme-system.css
+            grep -q "data-palette=\"$palette\"" styles/themes/theme-system.css
           done
           for reading in standard comfortable large; do
             grep -q "id: '$reading'" reading-system.js
@@ -182,12 +182,12 @@ jobs:
 
       - name: Validate forest palette material declarations
         run: |
-          grep -q -- '--page: #d8ddd3' forest-palette.css
-          grep -q -- '--page: #09130f' forest-palette.css
-          grep -q -- '--surface-solid: #f5f1e6' forest-palette.css
-          grep -q -- '--surface-solid: #1b2c24' forest-palette.css
-          grep -q -- '--icon-well-bg' forest-palette.css
-          grep -q 'forest-palette.css' index.html
+          grep -q -- '--page: #d8ddd3' styles/themes/forest-palette.css
+          grep -q -- '--page: #09130f' styles/themes/forest-palette.css
+          grep -q -- '--surface-solid: #f5f1e6' styles/themes/forest-palette.css
+          grep -q -- '--surface-solid: #1b2c24' styles/themes/forest-palette.css
+          grep -q -- '--icon-well-bg' styles/themes/forest-palette.css
+          grep -q 'styles/themes/forest-palette.css' index.html
           grep -q 'forest-palette.js' index.html
 
       - name: Parse HTML
@@ -213,9 +213,9 @@ jobs:
           test -f styles/components/ui-enhancements.css
           test -f styles/components/search-enhancements.css
           test -f styles/utilities/final-polish.css
-          test -f theme-system.css
-          test -f soft-contrast.css
-          test -f forest-palette.css
+          test -f styles/themes/theme-system.css
+          test -f styles/themes/soft-contrast.css
+          test -f styles/themes/forest-palette.css
           test -f styles/layout/theme-integration.css
           test -f styles/utilities/a11y.css
           test -f styles/components/game-guided-tour.css
@@ -270,8 +270,8 @@ jobs:
           grep -q 'reading-system.js' index.html
           grep -q 'theme-integration.js' index.html
           grep -q 'a11y-enhancements.js' index.html
-          grep -q 'theme-system.css' index.html
-          grep -q 'forest-palette.css' index.html
+          grep -q 'styles/themes/theme-system.css' index.html
+          grep -q 'styles/themes/forest-palette.css' index.html
           grep -q 'styles/components/icon-pilot.css' index.html
           grep -q 'styles/utilities/reading-system.css' index.html
           grep -q 'styles/utilities/a11y.css' index.html
