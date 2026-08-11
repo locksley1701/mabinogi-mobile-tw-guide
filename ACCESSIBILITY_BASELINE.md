@@ -188,7 +188,7 @@
 ## 11. 自動驗證
 
 ```bash
-node --check a11y-enhancements.js
+node --check src/accessibility/a11y-enhancements.js
 npm run test:e2e
 ```
 
