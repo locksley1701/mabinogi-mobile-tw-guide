@@ -208,7 +208,7 @@ jobs:
       - name: Check required assets, tests and routes
         run: |
           test -f styles.css
-          test -f cooking.css
+          test -f styles/pages/cooking.css
           test -f styles/components/icon-pilot.css
           test -f styles/components/ui-enhancements.css
           test -f styles/components/search-enhancements.css
