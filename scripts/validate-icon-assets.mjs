@@ -321,7 +321,7 @@ for (const full of walk(root)) {
 }
 
 const index = readFileSync(join(root, 'index.html'), 'utf8');
-for (const required of ['styles/components/icon-pilot.css', 'icon-pilot.js']) {
+for (const required of ['styles/components/icon-pilot.css', 'src/features/icon-pilot.js']) {
   if (!index.includes(required)) fail(`index.html 尚未載入 ${required}`);
 }
 for (const id of expectedProfessionSeries.keys()) {

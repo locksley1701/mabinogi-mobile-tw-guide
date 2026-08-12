@@ -23,7 +23,7 @@ jobs:
           node --check theme-system.js
           node --check src/themes/forest-palette.js
           node --check reading-system.js
-          node --check icon-pilot.js
+          node --check src/features/icon-pilot.js
           node --check scripts/validate-icon-assets.mjs
 
       - name: Validate contracts
