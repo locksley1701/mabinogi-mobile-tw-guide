@@ -72,7 +72,7 @@ node scripts/validate-icon-assets.mjs
 - 穩定英文 ID、公開資產路徑與唯一綁定。
 - PNG 簽章、IHDR 尺寸、alpha 通道與 SHA256。
 - 禁止內部別名、Windows 絕對路徑、原始解析資料與私人素材命名。
-- `index.html` 已載入 `styles/components/icon-pilot.css` 與 `icon-pilot.js`。
+- `index.html` 已載入 `styles/components/icon-pilot.css` 與 `src/features/icon-pilot.js`。
 
 ## 完成節點
 

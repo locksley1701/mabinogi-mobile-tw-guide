@@ -24,10 +24,10 @@ jobs:
           node --check theme-boot.js
           node --check search-normalization.js
           node --check app.js
-          node --check cooking.js
-          node --check icon-pilot.js
+          node --check src/features/cooking.js
+          node --check src/features/icon-pilot.js
           node --check ui-enhancements.js
-          node --check search-enhancements.js
+          node --check src/enhancements/search-enhancements.js
           node --check src/enhancements/final-polish.js
           node --check theme-system.js
           node --check src/themes/forest-palette.js
@@ -222,8 +222,8 @@ jobs:
           test -f styles/utilities/reading-system.css
           test -f theme-boot.js
           test -f search-normalization.js
-          test -f search-enhancements.js
-          test -f icon-pilot.js
+          test -f src/enhancements/search-enhancements.js
+          test -f src/features/icon-pilot.js
           test -f theme-system.js
           test -f src/themes/forest-palette.js
           test -f reading-system.js
@@ -263,8 +263,8 @@ jobs:
           grep -q '#/profession/archer' index.html
           grep -q 'theme-boot.js' index.html
           grep -q 'search-normalization.js' index.html
-          grep -q 'search-enhancements.js' index.html
-          grep -q 'icon-pilot.js' index.html
+          grep -q 'src/enhancements/search-enhancements.js' index.html
+          grep -q 'src/features/icon-pilot.js' index.html
           grep -q 'theme-system.js' index.html
           grep -q 'src/themes/forest-palette.js' index.html
           grep -q 'reading-system.js' index.html
